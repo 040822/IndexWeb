@@ -3,13 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
+title: Web Index
+subtitle: '040822の Web Index'
 description: ''
 keywords:
-author: John Doe
-language: en
-timezone: ''
+author: 040822
+language: zh-CN
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -102,5 +102,5 @@ theme: webstack
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: <RepoGit>
-  branch: <BranchName>
+  repo: https://github.com/040822/IndexWeb.git
+  branch: master
