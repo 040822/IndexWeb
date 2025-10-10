@@ -23,6 +23,6 @@
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.0.0",
     "hexo-theme-webstack": "^3.0.5",
-    "strip-ansi": "5.2.0"
+    "strip-ansi": "7.1.2"
   }
 }
